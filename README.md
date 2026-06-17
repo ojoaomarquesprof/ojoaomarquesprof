@@ -161,15 +161,6 @@ Site institucional para escola de música, desenvolvido para apresentar cursos, 
 
 ---
 
-## Estatísticas
-
-<p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ojoaomarquesprof&show_icons=true&theme=github_dark&hide_border=true&hide_title=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ojoaomarquesprof&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
-</p>
-
----
-
 ## Foco atual
 
 - Desenvolvimento de aplicações web modernas
