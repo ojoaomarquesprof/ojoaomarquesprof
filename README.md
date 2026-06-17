@@ -2,7 +2,7 @@
 
 <p align="center">
   <img 
-    src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=850&lines=Desenvolvedor+Full+Stack;React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript+%E2%80%A2+Node.js;SaaS+%E2%80%A2+Sistemas+Internos+%E2%80%A2+Aplica%C3%A7%C3%B5es+Web" 
+    src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=850&lines=Desenvolvedor+Full+Stack;React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript+%E2%80%A2+Node.js;SaaS+%E2%80%A2+Sistemas+Internos+%E2%80%A2+Portais+Educacionais" 
     alt="Typing SVG" 
   />
 </p>
@@ -33,9 +33,9 @@
 
 ## Sobre mim
 
-Sou Desenvolvedor Full Stack com foco na criação de aplicações web modernas, plataformas SaaS, sistemas internos e sites institucionais.
+Sou Desenvolvedor Full Stack com foco na criação de aplicações web modernas, plataformas SaaS, sistemas internos, portais educacionais e sites institucionais.
 
-Tenho experiência prática em projetos reais, incluindo sistemas de gestão, aplicações para clínicas, portais educacionais e sites profissionais para diferentes segmentos.
+Tenho experiência prática em projetos reais, incluindo sistemas de gestão, aplicações para clínicas, plataformas educacionais e sites profissionais para diferentes segmentos.
 
 Atuo desde a construção da interface até a organização de fluxos, autenticação, modelagem de dados, integração com APIs, banco de dados e deploy.
 
@@ -85,6 +85,26 @@ Plataforma para gestão de clínicas e profissionais da psicologia, com módulos
 
 ---
 
+### BCD Aliança — Portal educacional
+
+Portal educacional desenvolvido para uma plataforma de ensino, com foco em experiência do aluno, organização de conteúdos, vídeos on-demand e simulados.
+
+**Principais recursos:**
+
+- Área do aluno
+- Organização de aulas e conteúdos
+- Vídeos on-demand
+- Simulados e questões
+- Interface responsiva
+- Estrutura pensada para aprendizagem digital
+- Experiência focada em usabilidade e clareza
+
+**Stack:** Next.js, TypeScript, React, Tailwind CSS.
+
+**Observação:** código-fonte mantido privado por se tratar de um projeto real de cliente/instituição.
+
+---
+
 ### Lotus Music — Sistema de gestão escolar
 
 Sistema administrativo para escola de música, com foco em controle de alunos, professores, aulas, organização interna e fluxo operacional.
@@ -101,25 +121,6 @@ Sistema administrativo para escola de música, com foco em controle de alunos, p
 **Stack:** Next.js, TypeScript, React, Supabase, PostgreSQL, Tailwind CSS.
 
 [Ver repositório](https://github.com/ojoaomarquesprof/lotusmusic)
-
----
-
-### Karol Pacheco Arquitetura — Site institucional premium
-
-Site institucional e portfólio para arquitetura, com foco em apresentação visual, experiência do usuário, performance e SEO.
-
-**Principais recursos:**
-
-- Interface responsiva
-- Portfólio de projetos
-- Estrutura otimizada para SEO
-- Otimização visual
-- Experiência institucional premium
-- Layout moderno e profissional
-
-**Stack:** Next.js, TypeScript, React, Tailwind CSS.
-
-[Ver repositório](https://github.com/ojoaomarquesprof/karolpacheco)
 
 ---
 
@@ -166,6 +167,7 @@ Site institucional para escola de música, desenvolvido para apresentar cursos, 
 - Desenvolvimento de aplicações web modernas
 - Arquitetura de sistemas internos
 - Plataformas SaaS
+- Portais educacionais
 - Interfaces responsivas
 - Integração com APIs
 - Modelagem de dados com PostgreSQL
