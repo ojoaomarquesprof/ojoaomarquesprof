@@ -1,5 +1,10 @@
 <h1 align="center">João Marques</h1>
-
+<p align="center">
+  <img 
+    src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Desenvolvedor+Full+Stack;React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript+%E2%80%A2+Node.js;Construindo+SaaS%2C+sistemas+internos+e+aplica%C3%A7%C3%B5es+web" 
+    alt="Typing SVG" 
+  />
+</p>
 <p align="center">
   Desenvolvedor Full Stack focado em aplicações web modernas, SaaS, sistemas internos e interfaces orientadas à experiência do usuário.
 </p>
