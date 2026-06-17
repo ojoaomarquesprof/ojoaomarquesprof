@@ -1,12 +1,14 @@
 <h1 align="center">João Marques</h1>
+
 <p align="center">
   <img 
-    src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Desenvolvedor+Full+Stack;React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript+%E2%80%A2+Node.js;Construindo+SaaS%2C+sistemas+internos+e+aplica%C3%A7%C3%B5es+web" 
+    src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=850&lines=Desenvolvedor+Full+Stack;React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript+%E2%80%A2+Node.js;SaaS+%E2%80%A2+Sistemas+Internos+%E2%80%A2+Aplica%C3%A7%C3%B5es+Web" 
     alt="Typing SVG" 
   />
 </p>
+
 <p align="center">
-  Desenvolvedor Full Stack focado em aplicações web modernas, SaaS, sistemas internos e interfaces orientadas à experiência do usuário.
+  Desenvolvedor Full Stack focado em aplicações web modernas, plataformas SaaS, sistemas internos e interfaces orientadas à experiência do usuário.
 </p>
 
 <p align="center">
@@ -19,7 +21,12 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/jo%C3%A3o-marques-332709417/">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/jo%C3%A3o-marques-332709417/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/ojoaomarquesprof">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
 </p>
 
 ---
@@ -32,7 +39,7 @@ Tenho experiência prática em projetos reais, incluindo sistemas de gestão, ap
 
 Atuo desde a construção da interface até a organização de fluxos, autenticação, modelagem de dados, integração com APIs, banco de dados e deploy.
 
-Atualmente estou em busca de uma oportunidade como Desenvolvedor Front-End ou Full Stack em modelo remoto.
+Atualmente busco uma oportunidade como Desenvolvedor Front-End ou Full Stack em modelo remoto, contribuindo com organização, visão de produto e evolução constante.
 
 ---
 
@@ -49,6 +56,7 @@ Atualmente estou em busca de uma oportunidade como Desenvolvedor Front-End ou Fu
 ![Supabase](https://img.shields.io/badge/Supabase-181818?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 </div>
 
@@ -58,7 +66,7 @@ Atualmente estou em busca de uma oportunidade como Desenvolvedor Front-End ou Fu
 
 ### Nythos — SaaS para gestão de clínicas
 
-Plataforma para gestão de clínicas e profissionais de psicologia, com módulos de pacientes, agenda, prontuários, fluxo financeiro, equipe e área do paciente.
+Plataforma para gestão de clínicas e profissionais da psicologia, com módulos de pacientes, agenda, prontuários, fluxo financeiro, equipe e área do paciente.
 
 **Principais recursos:**
 
@@ -69,10 +77,11 @@ Plataforma para gestão de clínicas e profissionais de psicologia, com módulos
 - Controle financeiro
 - Área do paciente
 - Controle de permissões por usuário
+- Interface responsiva
 
 **Stack:** Next.js, TypeScript, Node.js, Supabase, PostgreSQL, Tailwind CSS.
 
-[Repositório](https://github.com/ojoaomarquesprof/nythos)
+[Ver repositório](https://github.com/ojoaomarquesprof/nythos)
 
 ---
 
@@ -82,15 +91,16 @@ Sistema administrativo para escola de música, com foco em controle de alunos, p
 
 **Principais recursos:**
 
-- Cadastro de alunos
-- Organização de professores
+- Cadastro e organização de alunos
+- Gestão de professores
 - Controle de aulas
 - Painel administrativo
-- Fluxo de gestão escolar
+- Organização de dados escolares
+- Fluxo de gestão interna
 
 **Stack:** Next.js, TypeScript, React, Supabase, PostgreSQL, Tailwind CSS.
 
-[Repositório](https://github.com/ojoaomarquesprof/lotusmusic)
+[Ver repositório](https://github.com/ojoaomarquesprof/lotusmusic)
 
 ---
 
@@ -102,13 +112,14 @@ Site institucional e portfólio para arquitetura, com foco em apresentação vis
 
 - Interface responsiva
 - Portfólio de projetos
-- SEO técnico
-- Otimização de imagens
-- Animações e experiência visual
+- Estrutura otimizada para SEO
+- Otimização visual
+- Experiência institucional premium
+- Layout moderno e profissional
 
-**Stack:** Next.js, TypeScript, Tailwind CSS.
+**Stack:** Next.js, TypeScript, React, Tailwind CSS.
 
-[Repositório](https://github.com/ojoaomarquesprof/karolpacheco)
+[Ver repositório](https://github.com/ojoaomarquesprof/karolpacheco)
 
 ---
 
@@ -116,18 +127,58 @@ Site institucional e portfólio para arquitetura, com foco em apresentação vis
 
 Site institucional para empresa de vidraçaria, desenvolvido com foco em apresentação de serviços, autoridade visual e conversão.
 
+**Principais recursos:**
+
+- Apresentação institucional
+- Listagem de serviços
+- Layout responsivo
+- Seções de conversão
+- Design moderno
+- Estrutura otimizada para web
+
 **Stack:** Next.js, TypeScript, React, Tailwind CSS.
 
-[Repositório](https://github.com/ojoaomarquesprof/envidrace)
+[Ver repositório](https://github.com/ojoaomarquesprof/envidrace)
+
+---
+
+### Lotus Music — Site institucional
+
+Site institucional para escola de música, desenvolvido para apresentar cursos, identidade da escola e facilitar a captação de novos alunos.
+
+**Principais recursos:**
+
+- Página institucional
+- Apresentação de cursos
+- Identidade visual personalizada
+- Layout responsivo
+- Seções de conversão
+- Otimização para dispositivos móveis
+
+**Stack:** Next.js, TypeScript, React, Tailwind CSS.
+
+[Ver repositório](https://github.com/ojoaomarquesprof/lotusmusicsite)
 
 ---
 
 ## Estatísticas
 
 <p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ojoaomarquesprof&show_icons=true&theme=github_dark&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ojoaomarquesprof&layout=compact&theme=github_dark&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ojoaomarquesprof&show_icons=true&theme=github_dark&hide_border=true&hide_title=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ojoaomarquesprof&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
 </p>
+
+---
+
+## Foco atual
+
+- Desenvolvimento de aplicações web modernas
+- Arquitetura de sistemas internos
+- Plataformas SaaS
+- Interfaces responsivas
+- Integração com APIs
+- Modelagem de dados com PostgreSQL
+- Boas práticas com React, Next.js e TypeScript
 
 ---
 
@@ -135,5 +186,8 @@ Site institucional para empresa de vidraçaria, desenvolvido com foco em apresen
 
 Estou aberto a oportunidades como Desenvolvedor Front-End ou Full Stack em modelo remoto.
 
-- LinkedIn: https://www.linkedin.com/in/jo%C3%A3o-marques-332709417/
-- GitHub: https://github.com/ojoaomarquesprof
+<p align="left">
+  <a href="https://www.linkedin.com/in/jo%C3%A3o-marques-332709417/">
+    <img src="https://img.shields.io/badge/LinkedIn-Entrar%20em%20contato-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
